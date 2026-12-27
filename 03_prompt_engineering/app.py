@@ -37,3 +37,25 @@ The output should include:
 - Meals with exact foods, portions, and timing
 """
 )
+
+'''
+Be clear, Be direct
+
+2 types of Guidelines for prompt engineering:
+1. on how the output should be structured or is expected
+2. provide steps the model should follow to generate the output
+
+Provide structure using XML tags:
+Example:- Here are the last 20 Pages of our sales record: <sales_records> {sales_record} </sales_record>
+
+Debug my code:
+
+<my_code>
+    printf('Hello)
+</my_code>
+
+Provide examples:
+
+1. One-shot
+2. Multi-shot
+'''
